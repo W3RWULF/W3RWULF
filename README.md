@@ -17,8 +17,8 @@ Please read carrd _before_ any interaction, *extremely mandatory.*
   <br>
   C+H strongly encouragedㅤㅤStrict no roleplayingㅤㅤDNC
   <br>
-  and/or colour pick unless you personally asked;
+  and/or colour pick unless you personally asked
   <br>
-  bob reynolds/sentry/void centric, MCU based account.
+  bob reynolds/sentry/void centricㅤㅤMCU based account.
 </details>
 </div>
