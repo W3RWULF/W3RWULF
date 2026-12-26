@@ -13,10 +13,12 @@ Please read carrd _before_ any interaction, *extremely mandatory.*
 
  <sub>
   <br>
-  Svein . Giovanni : (James(Bucky) . Logan)
+  Svein ; Sebastian
   <br>
-  C+H advocate/strongly encouragedㅤㅤStrict no roleplayingㅤㅤDNC
+  C+H strongly encouragedㅤㅤStrict no roleplayingㅤㅤDNC
   <br>
-  and/or colour pick unless you personally asked.
+  and/or colour pick unless you personally asked;
+  <br>
+  bob reynolds/sentry/void centric, MCU based account.
 </details>
 </div>
