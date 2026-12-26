@@ -4,10 +4,9 @@
 
 [atabook](https://itgtoml.atabook.org)ㅤ·ㅤ[carrd](https://itgtoml.carrd.co)
 <br>
+
 Please read carrd _before_ any interaction, *extremely mandatory.*
 <br>
-<br>
-<img width="800" height="68" alt="Untitled102_20261227001037" src="https://github.com/user-attachments/assets/c763f2cf-acf4-4f6a-b457-4c5d6eabd015" />
 <details>
  <summary> information for pony town. </summary>
 
