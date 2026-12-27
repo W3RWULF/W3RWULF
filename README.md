@@ -12,7 +12,7 @@
 
  <sub>
   <br>
-  Svein  Sebastian ; Referring to me by the name of my pony is ok
+  Svein · Sebastian : Referring to me by the name of my pony is ok
   <br>
   C+H strongly encouragedㅤㅤStrict no roleplayingㅤㅤDNC
   <br>
