@@ -1,7 +1,7 @@
  <div align="center">
 <img width="736" height="272" alt="Untitled98_20261226233803" src="https://github.com/user-attachments/assets/a55cdd30-94da-4b1f-997e-ba7df7b893d8" />
-... memento vivere.
-
+<span style="color: #788769;">. . . </span><span style="color: #879678;">memento </span><span style="color: #D0D5A9;">vivere.</span>
+  
 [atabook](https://itgtoml.atabook.org)ㅤ·ㅤ[carrd](https://itgtoml.carrd.co)ㅤ·ㅤ[strawpage](https://sebinkas.straw.page)
 <br>
 <br>
