@@ -5,8 +5,6 @@
 [atabook](https://itgtoml.atabook.org)ㅤ·ㅤ[carrd](https://itgtoml.carrd.co)ㅤ·ㅤ[strawpage](https://sebinkas.straw.page)
 <br>
 <br>
-<img width="800" height="68" alt="Untitled102_20261227001037" src="https://github.com/user-attachments/assets/42f6ca4d-a3a8-455c-96d8-13d4ab48788d" />
-<br>
 <details>
  <summary> information for pony town. </summary>
 
